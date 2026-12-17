@@ -71,6 +71,7 @@ model Model {
   isPromoted    Boolean?       @default(false)
   pricePromoted Int?           @default(0) //Precio de la prenda en promocion  
   prestamoItems PrestamoItem[]
+  isHidden      Boolean?       @default(false)
 }
 
 model Image {

@@ -12,6 +12,7 @@ export const create = async (req, res, next) => {
     alliancePrice: parseInt(body.alliancePrice),
     reference: parseInt(body.reference),
     isPromoted: body.isPromoted === "true" ? true : false,
+    isHidden: body.isHidden === "true" ? true : false,
   };
 
   const files = req.files;
@@ -53,6 +54,7 @@ export const update = async (req, res, next) => {
     basePrice: parseInt(body.basePrice),
     isPromoted: body.isPromoted === "true" ? true : false,
     pricePromoted: parseInt(body.pricePromoted),
+    isHidden: body.isHidden === "true" ? true : false,
   };
   console.log(newBody);
 
